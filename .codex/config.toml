@@ -1,0 +1,4 @@
+# MCP servers this project uses (Claude Code and Pi read .mcp.json).
+[mcp_servers.duckdb]
+command = "uvx"
+args = ["mcp-server-duckdb", "--db-path", "data/results.duckdb", "--readonly"]
